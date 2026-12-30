@@ -1,0 +1,5 @@
+premake-system.lua
+premakeConfig.yml
+renpy-language-server-com.slnx
+*.csproj
+**/node_modules/**
